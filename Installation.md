@@ -1,6 +1,7 @@
 ### # Installation
 
-Possible ways to install:  
+Possible ways to install: 
+ 
 1. Download file position-manager.mq4 and move to  
 Application folder, "MetaTrader 4/MQL4/Experts"
 Then re-compile
