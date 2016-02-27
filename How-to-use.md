@@ -14,7 +14,7 @@ On the chart 2 horizontal dash lines will be drawn representing your partial tar
 It will be drawn at 50% and 75% of the default profit target. You can move it around to change the partial targets price.
 
 **Important note!**
-Be careful not to set the default profit target to small there will be possibility that stops can not be moved to break even because it's too close to current market price.
+Be careful not to set the default profit target too small there will be possibility that stops can not be moved to break even because it's too close to current market price.
 
 ![](http://artamplified.com/misc/images/position-manager-03.png)
 After partial target has been hit, the position-manager will close half of the position and another half for the second target on the remaining lots. The remaining lots will be used to reach profit target.
