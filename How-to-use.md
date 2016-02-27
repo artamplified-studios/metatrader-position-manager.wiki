@@ -9,7 +9,7 @@ You can change the default settings to your liking.
 At time of writing the amountPartialTarget has been tested with 2 as its default.
 
 ![](http://artamplified.com/misc/images/position-manager-02.png)
-When opening a trade default settings are being applied for stops and profit target.
+When opening a trade default settings are applied for stops and profit target.
 On the chart 2 horizontal dash lines will being drawn representing your partial targets.
 It will be drawn at 50% and 75% of the default profit target. You can move it around to change the partial targets price.
 
